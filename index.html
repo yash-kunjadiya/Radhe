@@ -17,25 +17,21 @@
             serif: ['Playfair Display', 'Georgia', 'serif'],
           },
           colors: {
-            stone: {
-              50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 300: '#d6d3d1',
-              400: '#a8a29e', 500: '#78716c', 600: '#57534e', 700: '#44403c',
-              800: '#292524', 900: '#1c1917',
-            },
-            amber: { 600: '#d97706', 700: '#b45309', 800: '#92400e' }
+            stone: { 50:'#fafaf9',100:'#f5f5f4',200:'#e7e5e4',300:'#d6d3d1',400:'#a8a29e',500:'#78716c',600:'#57534e',700:'#44403c',800:'#292524',900:'#1c1917' },
+            amber: { 600:'#d97706',700:'#b45309',800:'#92400e' }
           }
         }
       }
     };
   </script>
   <style>
-    body { background-color: #faf8f5; color: #1c1917; -webkit-tap-highlight-color: transparent; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .gallery-shadow { box-shadow: 0 12px 30px -10px rgba(28, 25, 23, 0.08), 0 4px 10px -4px rgba(28, 25, 23, 0.04); }
-    .drawer-panel { transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    .animate-fade-in { animation: fadeIn 0.3s ease-out forwards; }
+    body { background-color:#faf8f5; color:#1c1917; -webkit-tap-highlight-color:transparent; }
+    .no-scrollbar::-webkit-scrollbar { display:none; }
+    .no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+    .gallery-shadow { box-shadow:0 12px 30px -10px rgba(28,25,23,0.08),0 4px 10px -4px rgba(28,25,23,0.04); }
+    .drawer-panel { transition:transform 0.28s cubic-bezier(0.16,1,0.3,1); }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(8px);} to{opacity:1;transform:translateY(0);} }
+    .animate-fade-in { animation:fadeIn 0.3s ease-out forwards; }
   </style>
 </head>
 <body class="antialiased selection:bg-amber-100 selection:text-amber-900">
@@ -44,9 +40,7 @@
       <a href="#top" class="flex items-center gap-3 min-w-0">
         <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-stone-900 text-amber-400 flex items-center justify-center shadow-sm shrink-0 border border-stone-700">
           <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <rect x="3" y="3" width="18" height="18" rx="2" />
-            <rect x="7" y="7" width="10" height="10" rx="1" />
-            <path d="M3 16l4-4 3 3 5-5 6 6" />
+            <rect x="3" y="3" width="18" height="18" rx="2" /><rect x="7" y="7" width="10" height="10" rx="1" /><path d="M3 16l4-4 3 3 5-5 6 6" />
           </svg>
         </div>
         <div class="min-w-0">
@@ -55,16 +49,10 @@
         </div>
       </a>
       <div class="flex items-center gap-2 shrink-0">
-        <a id="headerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all">
-          <span>💬</span><span>WhatsApp</span>
-        </a>
-        <button id="ownerModeBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold shadow-sm transition-all cursor-pointer">
-          <span id="ownerModeIcon">🔒</span><span id="ownerModeText" class="hidden sm:inline">Owner Mode</span>
-        </button>
+        <a id="headerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all"><span>💬</span><span>WhatsApp</span></a>
+        <button id="ownerModeBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold shadow-sm transition-all cursor-pointer"><span id="ownerModeIcon">🔒</span><span id="ownerModeText" class="hidden sm:inline">Owner Mode</span></button>
         <button id="openCartBtn" type="button" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all cursor-pointer">
-          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-          </svg>
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
           <span class="hidden sm:inline">Cart</span>
           <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-amber-500 text-stone-950 text-[11px] font-bold">0</span>
         </button>
@@ -75,23 +63,13 @@
   <section id="top" class="relative overflow-hidden border-b border-stone-200/70 bg-gradient-to-b from-stone-100/80 to-[#faf8f5]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-200 text-amber-900 text-xs font-semibold mb-4">
-          <span>✨</span><span>Handcrafted Wooden, Acrylic &amp; Collage Frames</span>
-        </div>
-        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-stone-900 leading-[1.15] tracking-tight">
-          Frame Your Favourite Memories With Timeless Craft.
-        </h1>
-        <p class="mt-3 sm:mt-4 text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">
-          Apni pasandida photo frame chunein, size select karein aur seedha WhatsApp par order karein. Custom sizes aur same-day local delivery available.
-        </p>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-200 text-amber-900 text-xs font-semibold mb-4"><span>✨</span><span>Handcrafted Wooden, Acrylic &amp; Collage Frames</span></div>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-stone-900 leading-[1.15] tracking-tight">Frame Your Favourite Memories With Timeless Craft.</h1>
+        <p class="mt-3 sm:mt-4 text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">Apni pasandida photo frame chunein, size select karein aur seedha WhatsApp par order karein. Custom sizes aur same-day local delivery available.</p>
         <div class="mt-5 flex flex-wrap items-center gap-3">
           <a href="#catalogue" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition-all">Browse Collection</a>
-          <a id="heroWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition-all sm:hidden">
-            <span>💬</span> WhatsApp Chat
-          </a>
-          <span id="syncStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-stone-200 text-[11px] font-medium text-stone-600">
-            <span class="w-2 h-2 rounded-full bg-amber-500"></span>Checking storage...
-          </span>
+          <a id="heroWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition-all sm:hidden"><span>💬</span> WhatsApp Chat</a>
+          <span id="syncStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-stone-200 text-[11px] font-medium text-stone-600"><span class="w-2 h-2 rounded-full bg-amber-500"></span>Checking storage...</span>
         </div>
       </div>
     </div>
@@ -111,10 +89,7 @@
           <label class="text-xs font-bold uppercase tracking-wider text-stone-500">Frame Photo</label>
           <div id="photoPreviewBox" class="aspect-[4/3] w-full rounded-xl border-2 border-dashed border-stone-300 bg-stone-50 flex flex-col items-center justify-center overflow-hidden relative">
             <img id="photoPreviewImg" src="" alt="Preview" class="hidden w-full h-full object-cover" />
-            <div id="photoPreviewPlaceholder" class="text-center p-4">
-              <div class="text-3xl mb-1">📷</div>
-              <div class="text-xs font-medium text-stone-500">Camera ya Gallery se photo chunein</div>
-            </div>
+            <div id="photoPreviewPlaceholder" class="text-center p-4"><div class="text-3xl mb-1">📷</div><div class="text-xs font-medium text-stone-500">Camera ya Gallery se photo chunein</div></div>
           </div>
           <label class="w-full cursor-pointer inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
             <span>📸</span><span>Take Photo / Choose Gallery</span>
@@ -130,10 +105,7 @@
           <div>
             <label for="frameCategoryInput" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">Category *</label>
             <select id="frameCategoryInput" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm bg-white">
-              <option value="Wooden Frames">Wooden Frames</option>
-              <option value="Acrylic Frames">Acrylic Frames</option>
-              <option value="Collage Sets">Collage Sets</option>
-              <option value="Gift Frames">Gift Frames</option>
+              <option value="Wooden Frames">Wooden Frames</option><option value="Acrylic Frames">Acrylic Frames</option><option value="Collage Sets">Collage Sets</option><option value="Gift Frames">Gift Frames</option>
             </select>
           </div>
           <div>
@@ -157,21 +129,16 @@
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
       <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
       <div class="relative w-full md:w-72 shrink-0">
-        <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
-        </svg>
+        <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
         <input id="searchInput" type="text" placeholder="Search frames..." class="w-full pl-10 pr-4 py-2 rounded-xl bg-white border border-stone-200 focus:border-stone-900 outline-none text-sm shadow-sm" />
       </div>
     </div>
     <div class="flex items-center justify-between text-xs text-stone-500 font-medium mb-5">
-      <span id="frameCountLabel">Showing frames</span>
-      <span>Select size to see updated price</span>
+      <span id="frameCountLabel">Showing frames</span><span>Select size to see updated price</span>
     </div>
     <div id="framesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-dashed border-stone-300">
-      <div class="text-4xl mb-2">🖼️</div>
-      <h3 class="font-serif text-xl font-bold text-stone-800">No frames found</h3>
-      <p class="text-sm text-stone-500 mt-1">Try changing the category filter or search text.</p>
+      <div class="text-4xl mb-2">🖼️</div><h3 class="font-serif text-xl font-bold text-stone-800">No frames found</h3><p class="text-sm text-stone-500 mt-1">Try changing the category filter or search text.</p>
     </div>
   </main>
 
@@ -186,8 +153,7 @@
     <div class="bg-white rounded-3xl max-w-xs w-full p-6 shadow-2xl border border-stone-200 animate-fade-in">
       <div class="text-center mb-4">
         <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-2xl mx-auto mb-2">🔐</div>
-        <h3 class="font-serif text-xl font-bold text-stone-900">Owner Access</h3>
-        <p class="text-xs text-stone-500 mt-1">Enter 4-digit PIN (default: <strong>1234</strong>)</p>
+        <h3 class="font-serif text-xl font-bold text-stone-900">Owner Access</h3><p class="text-xs text-stone-500 mt-1">Enter 4-digit PIN (default: <strong>1234</strong>)</p>
       </div>
       <form id="pinForm" class="space-y-3">
         <input id="pinInput" type="password" inputmode="numeric" maxlength="6" placeholder="••••" class="w-full text-center tracking-[0.5em] text-2xl font-bold py-3 rounded-xl border border-stone-300 focus:border-stone-900 outline-none" />
@@ -220,3 +186,170 @@
   <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-200">
     <div id="toastMsg" class="px-4 py-2.5 rounded-full bg-stone-900 text-white text-xs sm:text-sm font-semibold shadow-xl">Updated</div>
   </div>
+  <script type="module">
+    const firebaseConfig = { apiKey:"", authDomain:"", projectId:"", storageBucket:"", messagingSenderId:"", appId:"" };
+    const SHOP_NAME = "ArtFrame Studio", SHOP_WHATSAPP = "919876543210", OWNER_PIN = "1234";
+    const LOCAL_STORAGE_KEY = "artframe_studio_frames_v1", FIRESTORE_COLLECTION = "photo_frames";
+    const CATEGORIES = ["All", "Wooden Frames", "Acrylic Frames", "Collage Sets", "Gift Frames"];
+    const SIZE_OPTIONS = [{ label:'6×8"', extra:0 }, { label:'8×12"', extra:200 }, { label:'12×18"', extra:450 }];
+
+    function createFrameArt(bg, outer, mat, title, accent = "#d97706") {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450"><rect width="600" height="450" fill="${bg}"/><rect x="148" y="68" width="320" height="330" rx="6" fill="rgba(0,0,0,0.14)"/><rect x="140" y="58" width="320" height="330" rx="4" fill="${outer}"/><rect x="158" y="76" width="284" height="294" fill="${mat}"/><rect x="192" y="110" width="216" height="226" fill="#ebe7e0"/><circle cx="300" cy="188" r="36" fill="${accent}" opacity="0.85"/><path d="M192 292 L262 222 L318 272 L356 238 L408 292 L408 336 L192 336 Z" fill="${outer}" opacity="0.75"/><text x="300" y="356" font-family="Georgia, serif" font-size="13" fill="#57534e" text-anchor="middle" letter-spacing="1.5">${title}</text></svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg.trim())}`;
+    }
+
+    const SAMPLE_FRAMES = [
+      { id:"s1", name:"Heritage Teak Wood Frame", category:"Wooden Frames", basePrice:499, description:"Solid teak wood border with warm satin polish and clear acrylic.", inStock:true, image:createFrameArt("#f3efe8","#5c3a21","#faf8f5","TEAK WOOD","#b45309"), createdAt:Date.now()-6000 },
+      { id:"s2", name:"Modern Black Gallery Frame", category:"Wooden Frames", basePrice:449, description:"Minimalist matte black profile with crisp white mount mat.", inStock:true, image:createFrameArt("#eceae4","#1c1917","#ffffff","BLACK GALLERY","#78716c"), createdAt:Date.now()-5000 },
+      { id:"s3", name:"Frameless Crystal Acrylic", category:"Acrylic Frames", basePrice:699, description:"Gloss 5mm acrylic wall mount with brushed gold studs.", inStock:true, image:createFrameArt("#f4f4f5","#292524","#e0f2fe","ACRYLIC","#0284c7"), createdAt:Date.now()-4000 },
+      { id:"s4", name:"Family Memory 5-Frame Collage", category:"Collage Sets", basePrice:1299, description:"Multi-frame wall gallery set in walnut finish.", inStock:true, image:createFrameArt("#f0ebe3","#4a3222","#faf8f5","COLLAGE","#a16207"), createdAt:Date.now()-3000 },
+      { id:"s5", name:"Anniversary Gold Edge Gift Frame", category:"Gift Frames", basePrice:549, description:"Champagne gold slim border in gift box.", inStock:true, image:createFrameArt("#f8f3ea","#92400e","#fffbeb","GIFT EDITION","#d97706"), createdAt:Date.now()-2000 },
+      { id:"s6", name:"Floating Magnetic Acrylic Stand", category:"Acrylic Frames", basePrice:599, description:"Tabletop frame with 4 corner magnets.", inStock:false, image:createFrameArt("#eef2f6","#334155","#f8fafc","MAGNETIC","#475569"), createdAt:Date.now()-1000 }
+    ];
+
+    let frames = [], activeCategory = "All", searchQuery = "", isOwnerMode = false, selectedSizes = {}, cart = [], pendingCompressedImage = "";
+    let db = null, firestoreOps = null, useFirebase = false, toastTimer;
+    const $ = (id) => document.getElementById(id);
+
+    function showToast(msg) {
+      $("toastMsg").textContent = msg;
+      $("toast").classList.remove("opacity-0","translate-y-3"); $("toast").classList.add("opacity-100","translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { $("toast").classList.add("opacity-0","translate-y-3"); $("toast").classList.remove("opacity-100","translate-y-0"); }, 2200);
+    }
+    const buildWhatsAppUrl = (t) => `https://wa.me/${SHOP_WHATSAPP.replace(/\D/g,"")}?text=${encodeURIComponent(t)}`;
+    const updateSyncBadge = (l, c) => { $("syncStatusBadge").innerHTML = `<span class="w-2 h-2 rounded-full ${c?"bg-emerald-500":"bg-amber-500"}"></span>${l}`; };
+
+    async function initStorage() {
+      if (firebaseConfig?.apiKey?.trim().length > 10) {
+        try {
+          const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js");
+          const fs = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js");
+          db = fs.getFirestore(initializeApp(firebaseConfig)); firestoreOps = fs; useFirebase = true;
+          updateSyncBadge("Live Cloud Sync", true);
+          fs.onSnapshot(fs.collection(db, FIRESTORE_COLLECTION), (snap) => {
+            frames = snap.empty ? [...SAMPLE_FRAMES] : snap.docs.map((d)=>({id:d.id,...d.data()})).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+            renderFrames();
+          }, () => { useFirebase = false; loadLocalFrames(); updateSyncBadge("Local Storage", false); });
+          return;
+        } catch (e) {}
+      }
+      loadLocalFrames(); updateSyncBadge("Local Storage (Demo)", false);
+    }
+
+    function loadLocalFrames() {
+      try { const p = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY)||"null"); if (Array.isArray(p)&&p.length) { frames=p; renderFrames(); return; } } catch(e){}
+      frames = [...SAMPLE_FRAMES]; saveLocalFrames(); renderFrames();
+    }
+    function saveLocalFrames() {
+      try { localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(frames)); } catch(e) { showToast("Storage full!"); }
+    }
+    async function addFrameRecord(nf) {
+      if (useFirebase && db && firestoreOps) { await firestoreOps.addDoc(firestoreOps.collection(db, FIRESTORE_COLLECTION), nf); showToast("Published live!"); }
+      else { frames.unshift({ id:"frame-"+Date.now(), ...nf }); saveLocalFrames(); renderFrames(); showToast("Saved locally!"); }
+    }
+    async function toggleFrameStock(id) {
+      const t = frames.find((f)=>f.id===id); if (!t) return; const ns = !t.inStock;
+      if (useFirebase && db && firestoreOps && !id.startsWith("s")) await firestoreOps.updateDoc(firestoreOps.doc(db, FIRESTORE_COLLECTION, id), { inStock:ns });
+      else { t.inStock=ns; saveLocalFrames(); renderFrames(); }
+      showToast(ns?"In Stock":"Out of Stock");
+    }
+    async function deleteFrameRecord(id) {
+      if (useFirebase && db && firestoreOps && !id.startsWith("s")) await firestoreOps.deleteDoc(firestoreOps.doc(db, FIRESTORE_COLLECTION, id));
+      else { frames = frames.filter((f)=>f.id!==id); saveLocalFrames(); renderFrames(); }
+      showToast("Deleted");
+    }
+    function compressImageToBase64(file, maxDim=900, quality=0.72) {
+      return new Promise((res, rej) => {
+        const r = new FileReader(); r.onerror=()=>rej(); r.onload=(e)=>{
+          const img = new Image(); img.onerror=()=>rej(); img.onload=()=>{
+            const c=document.createElement("canvas"); let {width,height}=img;
+            if (width>maxDim||height>maxDim){const k=Math.min(maxDim/width,maxDim/height);width=Math.round(width*k);height=Math.round(height*k);}
+            c.width=width; c.height=height; const ctx=c.getContext("2d"); ctx.fillStyle="#fff"; ctx.fillRect(0,0,width,height); ctx.drawImage(img,0,0,width,height);
+            let out=c.toDataURL("image/jpeg",quality); if(out.length>180000) out=c.toDataURL("image/jpeg",0.55); res(out);
+          }; img.src=e.target.result;
+        }; r.readAsDataURL(file);
+      });
+    }
+    function renderCategoryTabs() {
+      $("categoryTabs").innerHTML = CATEGORIES.map((c)=>`<button type="button" data-cat="${c}" class="cat-tab whitespace-nowrap px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${c===activeCategory?"bg-stone-900 text-white border-stone-900 shadow-sm":"bg-white text-stone-600 border-stone-200 hover:border-stone-400"}">${c}</button>`).join("");
+      document.querySelectorAll(".cat-tab").forEach((b)=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;renderCategoryTabs();renderFrames();}));
+    }
+    function renderFrames() {
+      const q = searchQuery.trim().toLowerCase();
+      const list = frames.filter((f)=>(activeCategory==="All"||f.category===activeCategory)&&(!q||(f.name||"").toLowerCase().includes(q)||(f.category||"").toLowerCase().includes(q)||(f.description||"").toLowerCase().includes(q)));
+      $("frameCountLabel").textContent = `Showing ${list.length} frame${list.length===1?"":"s"}`;
+      if (!list.length){$("framesGrid").innerHTML="";$("emptyState").classList.remove("hidden");return;}
+      $("emptyState").classList.add("hidden");
+      $("framesGrid").innerHTML = list.map((f)=>{
+        const si=selectedSizes[f.id]??0, sz=SIZE_OPTIONS[si], price=Number(f.basePrice||0)+sz.extra, ok=f.inStock!==false;
+        const wa=buildWhatsAppUrl(`Hello ${SHOP_NAME}! Order:\n*Frame:* ${f.name}\n*Size:* ${sz.label}\n*Price:* ₹${price}`);
+        return `<article class="bg-white rounded-3xl border border-stone-200/80 gallery-shadow overflow-hidden flex flex-col animate-fade-in">
+          <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden group"><img src="${f.image}" alt="${f.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ${ok?"":"grayscale opacity-75"}"/><span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-stone-800 text-[11px] font-semibold shadow-sm">${f.category}</span><span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold shadow-sm ${ok?"bg-emerald-600 text-white":"bg-rose-600 text-white"}">${ok?"In Stock":"Out of Stock"}</span></div>
+          <div class="p-4 sm:p-5 flex flex-col flex-1"><div class="flex items-start justify-between gap-2"><h3 class="font-serif text-lg font-bold text-stone-900 leading-snug">${f.name}</h3><div class="text-lg font-bold text-stone-900 shrink-0">₹${price}</div></div>
+          <p class="text-xs sm:text-sm text-stone-500 mt-1.5 leading-relaxed line-clamp-2">${f.description||"Premium photo frame."}</p>
+          <div class="mt-4"><div class="text-[11px] font-bold uppercase tracking-wider text-stone-400 mb-1.5">Select Size</div><div class="grid grid-cols-3 gap-1.5">${SIZE_OPTIONS.map((o,i)=>`<button type="button" data-frame-id="${f.id}" data-size-idx="${i}" class="size-btn py-1.5 rounded-lg text-xs font-semibold border transition-all cursor-pointer ${i===si?"bg-stone-900 text-white border-stone-900":"bg-stone-50 text-stone-600 border-stone-200 hover:border-stone-400"}">${o.label}</button>`).join("")}</div></div>
+          <div class="mt-4 pt-4 border-t border-stone-100 grid grid-cols-2 gap-2"><button type="button" data-add-cart="${f.id}" ${ok?"":"disabled"} class="add-cart-btn py-2.5 px-3 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 disabled:opacity-40 text-stone-800 text-xs font-bold transition-all cursor-pointer">+ Add to Cart</button><a href="${ok?wa:"#"}" target="${ok?"_blank":"_self"}" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl text-xs font-bold flex items-center justify-center gap-1 transition-all ${ok?"bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm":"bg-stone-200 text-stone-500 pointer-events-none"}"><span>💬</span><span>WhatsApp</span></a></div>
+          ${isOwnerMode?`<div class="mt-3 pt-3 border-t border-dashed border-amber-300 flex items-center gap-2"><button type="button" data-toggle-stock="${f.id}" class="toggle-stock-btn flex-1 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold cursor-pointer">${ok?"Mark Out of Stock":"Mark In Stock"}</button><button type="button" data-delete-frame="${f.id}" class="delete-frame-btn px-3 py-2 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-bold cursor-pointer">Delete</button></div>`:""}</div></article>`;
+      }).join("");
+      document.querySelectorAll(".size-btn").forEach((b)=>b.addEventListener("click",()=>{selectedSizes[b.dataset.frameId]=Number(b.dataset.sizeIdx);renderFrames();}));
+      document.querySelectorAll(".add-cart-btn").forEach((b)=>b.addEventListener("click",()=>addToCart(b.dataset.addCart)));
+      document.querySelectorAll(".toggle-stock-btn").forEach((b)=>b.addEventListener("click",()=>toggleFrameStock(b.dataset.toggleStock)));
+      document.querySelectorAll(".delete-frame-btn").forEach((b)=>b.addEventListener("click",()=>deleteFrameRecord(b.dataset.deleteFrame)));
+    }
+    function addToCart(id) {
+      const f=frames.find((x)=>x.id===id); if(!f)return; const sz=SIZE_OPTIONS[selectedSizes[id]??0], price=Number(f.basePrice||0)+sz.extra, key=`${id}__${sz.label}`;
+      const ex=cart.find((c)=>c.key===key); if(ex)ex.qty+=1; else cart.push({key,frameId:id,name:f.name,sizeLabel:sz.label,price,image:f.image,qty:1});
+      renderCart(); showToast(`Added ${f.name} (${sz.label})`);
+    }
+    function updateCartQty(k,d){const it=cart.find((c)=>c.key===k);if(!it)return;it.qty+=d;if(it.qty<=0)cart=cart.filter((c)=>c.key!==k);renderCart();}
+    function renderCart() {
+      const qty=cart.reduce((s,i)=>s+i.qty,0), amt=cart.reduce((s,i)=>s+i.price*i.qty,0);
+      $("cartCountBadge").textContent=qty; $("cartSubText").textContent=`${qty} item${qty===1?"":"s"}`;
+      if(!cart.length){$("cartEmpty").classList.remove("hidden");$("cartItemsContainer").innerHTML="";$("cartFooter").classList.add("hidden");return;}
+      $("cartEmpty").classList.add("hidden");$("cartFooter").classList.remove("hidden");$("cartTotalAmount").textContent=`₹${amt}`;
+      $("cartItemsContainer").innerHTML=cart.map((i)=>`<div class="flex items-center gap-3 p-3 rounded-2xl bg-stone-50 border border-stone-200"><img src="${i.image}" alt="${i.name}" class="w-16 h-14 rounded-xl object-cover border border-stone-200 shrink-0"/><div class="flex-1 min-w-0"><div class="text-xs sm:text-sm font-bold text-stone-900 truncate">${i.name}</div><div class="text-[11px] text-stone-500">Size: ${i.sizeLabel} • ₹${i.price}</div></div><div class="inline-flex items-center rounded-lg bg-white border border-stone-200 overflow-hidden shrink-0"><button type="button" data-cdec="${i.key}" class="cdec-btn w-7 h-7 text-stone-700 hover:bg-stone-100 font-bold cursor-pointer">−</button><span class="w-6 text-center text-xs font-bold">${i.qty}</span><button type="button" data-cinc="${i.key}" class="cinc-btn w-7 h-7 text-stone-700 hover:bg-stone-100 font-bold cursor-pointer">+</button></div></div>`).join("");
+      document.querySelectorAll(".cdec-btn").forEach((b)=>b.addEventListener("click",()=>updateCartQty(b.dataset.cdec,-1)));
+      document.querySelectorAll(".cinc-btn").forEach((b)=>b.addEventListener("click",()=>updateCartQty(b.dataset.cinc,1)));
+    }
+    const openCart=()=>{$("cartOverlay").classList.remove("hidden");requestAnimationFrame(()=>$("cartDrawer").classList.remove("translate-x-full"));};
+    const closeCart=()=>{$("cartDrawer").classList.add("translate-x-full");setTimeout(()=>$("cartOverlay").classList.add("hidden"),220);};
+    function setOwnerMode(en){isOwnerMode=en;$("adminPanel").classList.toggle("hidden",!en);$("ownerModeIcon").textContent=en?"🔓":"🔒";$("ownerModeText").textContent=en?"Owner Active":"Owner Mode";$("ownerModeBtn").classList.toggle("bg-amber-100",en);$("ownerModeBtn").classList.toggle("border-amber-400",en);renderFrames();if(en)$("adminPanel").scrollIntoView({behavior:"smooth",block:"start"});}
+
+    async function init() {
+      $("footerYear").textContent=new Date().getFullYear();
+      const gm=`Hello ${SHOP_NAME}! Enquiry about custom photo frames.`;
+      $("headerWhatsappBtn").href=buildWhatsAppUrl(gm); $("heroWhatsappBtn").href=buildWhatsAppUrl(gm);
+      renderCategoryTabs(); renderCart(); await initStorage();
+      $("searchInput").addEventListener("input",(e)=>{searchQuery=e.target.value;renderFrames();});
+      $("openCartBtn").addEventListener("click",openCart); $("closeCartBtn").addEventListener("click",closeCart); $("cartOverlay").addEventListener("click",closeCart);
+      $("clearCartBtn").addEventListener("click",()=>{cart=[];renderCart();});
+      $("checkoutWhatsappBtn").addEventListener("click",()=>{
+        if(!cart.length)return; let tot=0; const lines=[`*New Order — ${SHOP_NAME}*`,"------------------"];
+        cart.forEach((i,idx)=>{const lt=i.price*i.qty;tot+=lt;lines.push(`${idx+1}. ${i.name} (${i.sizeLabel}) × ${i.qty} = ₹${lt}`);});
+        lines.push("------------------",`*Total Estimate: ₹${tot}*`);
+        window.open(buildWhatsAppUrl(lines.join("\n")),"_blank","noopener,noreferrer");
+      });
+      $("ownerModeBtn").addEventListener("click",()=>{if(isOwnerMode){setOwnerMode(false);showToast("Owner Mode locked");}else{$("pinError").classList.add("hidden");$("pinInput").value="";$("pinModal").classList.remove("hidden");setTimeout(()=>$("pinInput").focus(),100);}});
+      $("cancelPinBtn").addEventListener("click",()=>$("pinModal").classList.add("hidden"));
+      $("pinForm").addEventListener("submit",(e)=>{e.preventDefault();if($("pinInput").value.trim()===OWNER_PIN){$("pinModal").classList.add("hidden");setOwnerMode(true);showToast("Owner Mode unlocked!");}else $("pinError").classList.remove("hidden");});
+      $("exitOwnerModeBtn").addEventListener("click",()=>{setOwnerMode(false);showToast("Owner Mode locked");});
+      $("framePhotoInput").addEventListener("change",async(e)=>{
+        const file=e.target.files?.[0]; if(!file)return; $("compressionInfo").textContent="Compressing...";
+        try{pendingCompressedImage=await compressImageToBase64(file);const kb=Math.round((pendingCompressedImage.length*3)/4/1024);$("photoPreviewImg").src=pendingCompressedImage;$("photoPreviewImg").classList.remove("hidden");$("photoPreviewPlaceholder").classList.add("hidden");$("compressionInfo").textContent=`Ready! ~${kb} KB`;}
+        catch(err){$("compressionInfo").textContent="Image error.";}
+      });
+      $("addFrameForm").addEventListener("submit",async(e)=>{
+        e.preventDefault();
+        const name=$("frameNameInput").value.trim(), category=$("frameCategoryInput").value, basePrice=Number($("framePriceInput").value), description=$("frameDescInput").value.trim();
+        if(!name||!basePrice)return;
+        const image=pendingCompressedImage||createFrameArt("#f3efe8","#57534e","#faf8f5",name.slice(0,18).toUpperCase());
+        $("saveFrameBtn").disabled=true;
+        try{await addFrameRecord({name,category,basePrice,description,inStock:true,image,createdAt:Date.now()});$("addFrameForm").reset();pendingCompressedImage="";$("photoPreviewImg").src="";$("photoPreviewImg").classList.add("hidden");$("photoPreviewPlaceholder").classList.remove("hidden");$("compressionInfo").textContent="Auto-compresses to ~100KB JPEG.";}
+        finally{$("saveFrameBtn").disabled=false;}
+      });
+    }
+    init();
+  </script>
+</body>
+</html>
