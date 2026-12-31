@@ -4,9 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ArtFrame Studio — Custom Photo Frames & Gallery</title>
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Inter & Playfair Display for gallery feel -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
@@ -20,59 +18,31 @@
           },
           colors: {
             stone: {
-              50: '#fafaf9',
-              100: '#f5f5f4',
-              200: '#e7e5e4',
-              300: '#d6d3d1',
-              400: '#a8a29e',
-              500: '#78716c',
-              600: '#57534e',
-              700: '#44403c',
-              800: '#292524',
-              900: '#1c1917',
+              50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 300: '#d6d3d1',
+              400: '#a8a29e', 500: '#78716c', 600: '#57534e', 700: '#44403c',
+              800: '#292524', 900: '#1c1917',
             },
-            amber: {
-              600: '#d97706',
-              700: '#b45309',
-              800: '#92400e',
-            }
+            amber: { 600: '#d97706', 700: '#b45309', 800: '#92400e' }
           }
         }
       }
     };
   </script>
   <style>
-    body {
-      background-color: #faf8f5;
-      color: #1c1917;
-      -webkit-tap-highlight-color: transparent;
-    }
+    body { background-color: #faf8f5; color: #1c1917; -webkit-tap-highlight-color: transparent; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .gallery-shadow {
-      box-shadow: 0 12px 30px -10px rgba(28, 25, 23, 0.08), 0 4px 10px -4px rgba(28, 25, 23, 0.04);
-    }
-    .drawer-panel {
-      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .animate-fade-in {
-      animation: fadeIn 0.3s ease-out forwards;
-    }
+    .gallery-shadow { box-shadow: 0 12px 30px -10px rgba(28, 25, 23, 0.08), 0 4px 10px -4px rgba(28, 25, 23, 0.04); }
+    .drawer-panel { transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fadeIn 0.3s ease-out forwards; }
   </style>
 </head>
 <body class="antialiased selection:bg-amber-100 selection:text-amber-900">
-
-  <!-- ==================== STICKY HEADER ==================== -->
   <header class="sticky top-0 z-40 bg-[#faf8f5]/90 backdrop-blur-md border-b border-stone-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
-      <!-- Brand -->
       <a href="#top" class="flex items-center gap-3 min-w-0">
         <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-stone-900 text-amber-400 flex items-center justify-center shadow-sm shrink-0 border border-stone-700">
-          <!-- Inline SVG Frame Icon -->
           <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
             <rect x="3" y="3" width="18" height="18" rx="2" />
             <rect x="7" y="7" width="10" height="10" rx="1" />
@@ -80,45 +50,18 @@
           </svg>
         </div>
         <div class="min-w-0">
-          <div class="font-serif font-bold text-stone-900 text-lg sm:text-xl leading-tight truncate">
-            ArtFrame Studio
-          </div>
-          <div class="text-[11px] sm:text-xs font-medium text-stone-500 truncate">
-            Custom Frames &amp; Wall Galleries
-          </div>
+          <div class="font-serif font-bold text-stone-900 text-lg sm:text-xl leading-tight truncate">ArtFrame Studio</div>
+          <div class="text-[11px] sm:text-xs font-medium text-stone-500 truncate">Custom Frames &amp; Wall Galleries</div>
         </div>
       </a>
-
-      <!-- Actions -->
       <div class="flex items-center gap-2 shrink-0">
-        <!-- Quick WhatsApp Chat -->
-        <a
-          id="headerWhatsappBtn"
-          href="#"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all"
-        >
-          <span>💬</span>
-          <span>WhatsApp</span>
+        <a id="headerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all">
+          <span>💬</span><span>WhatsApp</span>
         </a>
-
-        <!-- Owner Mode Toggle -->
-        <button
-          id="ownerModeBtn"
-          type="button"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold shadow-sm transition-all"
-        >
-          <span id="ownerModeIcon">🔒</span>
-          <span id="ownerModeText" class="hidden sm:inline">Owner Mode</span>
+        <button id="ownerModeBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-stone-700 text-xs font-semibold shadow-sm transition-all cursor-pointer">
+          <span id="ownerModeIcon">🔒</span><span id="ownerModeText" class="hidden sm:inline">Owner Mode</span>
         </button>
-
-        <!-- Cart Button -->
-        <button
-          id="openCartBtn"
-          type="button"
-          class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all"
-        >
+        <button id="openCartBtn" type="button" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all cursor-pointer">
           <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
           </svg>
@@ -129,13 +72,11 @@
     </div>
   </header>
 
-  <!-- ==================== HERO SECTION ==================== -->
   <section id="top" class="relative overflow-hidden border-b border-stone-200/70 bg-gradient-to-b from-stone-100/80 to-[#faf8f5]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
       <div class="max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-200 text-amber-900 text-xs font-semibold mb-4">
-          <span>✨</span>
-          <span>Handcrafted Wooden, Acrylic &amp; Collage Frames</span>
+          <span>✨</span><span>Handcrafted Wooden, Acrylic &amp; Collage Frames</span>
         </div>
         <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-stone-900 leading-[1.15] tracking-tight">
           Frame Your Favourite Memories With Timeless Craft.
@@ -143,142 +84,68 @@
         <p class="mt-3 sm:mt-4 text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">
           Apni pasandida photo frame chunein, size select karein aur seedha WhatsApp par order karein. Custom sizes aur same-day local delivery available.
         </p>
-
-        <!-- Data Source Status Pill -->
         <div class="mt-5 flex flex-wrap items-center gap-3">
-          <a
-            href="#catalogue"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition-all"
-          >
-            Browse Collection
-          </a>
-          <a
-            id="heroWhatsappBtn"
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition-all sm:hidden"
-          >
+          <a href="#catalogue" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition-all">Browse Collection</a>
+          <a id="heroWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition-all sm:hidden">
             <span>💬</span> WhatsApp Chat
           </a>
           <span id="syncStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-stone-200 text-[11px] font-medium text-stone-600">
-            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-            Checking storage...
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span>Checking storage...
           </span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== OWNER MODE / ADMIN PANEL ==================== -->
   <section id="adminPanel" class="hidden bg-amber-50/70 border-b border-amber-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
         <div>
-          <h2 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 flex items-center gap-2">
-            <span>🛠️</span> Owner Mode — Manage Photo Frames
-          </h2>
-          <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
-            Mobile camera se seedha photo khinch kar naya frame add karein. Purane frames ke cards par Stock / Delete buttons active hain.
-          </p>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 flex items-center gap-2"><span>🛠️</span> Owner Mode — Manage Photo Frames</h2>
+          <p class="text-xs sm:text-sm text-stone-600 mt-0.5">Mobile camera se seedha photo khinch kar naya frame add karein. Purane frames ke cards par Stock / Delete buttons active hain.</p>
         </div>
-        <button
-          id="exitOwnerModeBtn"
-          type="button"
-          class="self-start sm:self-auto px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-semibold hover:bg-stone-800 transition-colors"
-        >
-          Lock &amp; Exit Owner Mode
-        </button>
+        <button id="exitOwnerModeBtn" type="button" class="self-start sm:self-auto px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-semibold hover:bg-stone-800 transition-colors cursor-pointer">Lock &amp; Exit Owner Mode</button>
       </div>
-
-      <!-- Add New Frame Form -->
       <form id="addFrameForm" class="bg-white rounded-2xl border border-stone-200 p-4 sm:p-6 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <!-- Left: Camera / Photo Upload & Preview -->
         <div class="lg:col-span-4 flex flex-col gap-3">
           <label class="text-xs font-bold uppercase tracking-wider text-stone-500">Frame Photo</label>
-          <div
-            id="photoPreviewBox"
-            class="aspect-[4/3] w-full rounded-xl border-2 border-dashed border-stone-300 bg-stone-50 flex flex-col items-center justify-center overflow-hidden relative"
-          >
+          <div id="photoPreviewBox" class="aspect-[4/3] w-full rounded-xl border-2 border-dashed border-stone-300 bg-stone-50 flex flex-col items-center justify-center overflow-hidden relative">
             <img id="photoPreviewImg" src="" alt="Preview" class="hidden w-full h-full object-cover" />
             <div id="photoPreviewPlaceholder" class="text-center p-4">
               <div class="text-3xl mb-1">📷</div>
               <div class="text-xs font-medium text-stone-500">Camera ya Gallery se photo chunein</div>
             </div>
           </div>
-
           <label class="w-full cursor-pointer inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
-            <span>📸</span>
-            <span>Take Photo / Choose Gallery</span>
-            <input
-              id="framePhotoInput"
-              type="file"
-              accept="image/*"
-              capture="environment"
-              class="hidden"
-            />
+            <span>📸</span><span>Take Photo / Choose Gallery</span>
+            <input id="framePhotoInput" type="file" accept="image/*" capture="environment" class="hidden" />
           </label>
-          <p id="compressionInfo" class="text-[11px] text-stone-500 text-center">
-            Auto-compresses to ~100KB JPEG for fast &amp; free storage.
-          </p>
+          <p id="compressionInfo" class="text-[11px] text-stone-500 text-center">Auto-compresses to ~100KB JPEG for fast &amp; free storage.</p>
         </div>
-
-        <!-- Right: Frame Details -->
         <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4 content-start">
           <div class="sm:col-span-2">
             <label for="frameNameInput" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">Frame Name *</label>
-            <input
-              id="frameNameInput"
-              type="text"
-              required
-              placeholder="e.g. Royal Teak Wood Wall Frame"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm"
-            />
+            <input id="frameNameInput" type="text" required placeholder="e.g. Royal Teak Wood Wall Frame" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm" />
           </div>
-
           <div>
             <label for="frameCategoryInput" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">Category *</label>
-            <select
-              id="frameCategoryInput"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm bg-white"
-            >
+            <select id="frameCategoryInput" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm bg-white">
               <option value="Wooden Frames">Wooden Frames</option>
               <option value="Acrylic Frames">Acrylic Frames</option>
               <option value="Collage Sets">Collage Sets</option>
               <option value="Gift Frames">Gift Frames</option>
             </select>
           </div>
-
           <div>
             <label for="framePriceInput" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">Base Price (6x8 inch, ₹) *</label>
-            <input
-              id="framePriceInput"
-              type="number"
-              min="50"
-              required
-              placeholder="e.g. 499"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm"
-            />
+            <input id="framePriceInput" type="number" min="50" required placeholder="e.g. 499" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm" />
           </div>
-
           <div class="sm:col-span-2">
             <label for="frameDescInput" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-1">Description</label>
-            <textarea
-              id="frameDescInput"
-              rows="2"
-              placeholder="Matte finish, shatterproof acrylic glass, wall & table stand included..."
-              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm resize-none"
-            ></textarea>
+            <textarea id="frameDescInput" rows="2" placeholder="Matte finish, shatterproof acrylic glass, wall & table stand included..." class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-stone-900 focus:ring-2 focus:ring-stone-200 outline-none text-sm resize-none"></textarea>
           </div>
-
           <div class="sm:col-span-2 flex flex-wrap items-center gap-3 pt-1">
-            <button
-              id="saveFrameBtn"
-              type="submit"
-              class="px-6 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition-all disabled:opacity-50"
-            >
-              + Add Frame to Catalogue
-            </button>
+            <button id="saveFrameBtn" type="submit" class="px-6 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold shadow-sm transition-all disabled:opacity-50 cursor-pointer">+ Add Frame to Catalogue</button>
             <span class="text-xs text-stone-500">Size upgrades (8x12: +₹200, 12x18: +₹450) auto-calculated.</span>
           </div>
         </div>
@@ -286,39 +153,21 @@
     </div>
   </section>
 
-  <!-- ==================== CATALOGUE ==================== -->
   <main id="catalogue" class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-    <!-- Filter Tabs & Search -->
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
-      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-        <!-- Populated by JS -->
-      </div>
-
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
       <div class="relative w-full md:w-72 shrink-0">
         <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
         </svg>
-        <input
-          id="searchInput"
-          type="text"
-          placeholder="Search frames..."
-          class="w-full pl-10 pr-4 py-2 rounded-xl bg-white border border-stone-200 focus:border-stone-900 outline-none text-sm shadow-sm"
-        />
+        <input id="searchInput" type="text" placeholder="Search frames..." class="w-full pl-10 pr-4 py-2 rounded-xl bg-white border border-stone-200 focus:border-stone-900 outline-none text-sm shadow-sm" />
       </div>
     </div>
-
-    <!-- Product Count -->
     <div class="flex items-center justify-between text-xs text-stone-500 font-medium mb-5">
       <span id="frameCountLabel">Showing frames</span>
       <span>Select size to see updated price</span>
     </div>
-
-    <!-- Grid -->
-    <div id="framesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <!-- Populated by JS -->
-    </div>
-
-    <!-- Empty State -->
+    <div id="framesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-dashed border-stone-300">
       <div class="text-4xl mb-2">🖼️</div>
       <h3 class="font-serif text-xl font-bold text-stone-800">No frames found</h3>
@@ -326,21 +175,13 @@
     </div>
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
   <footer class="border-t border-stone-200 bg-white py-8 mt-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-stone-500">
-      <div>
-        <strong class="font-serif text-stone-900 text-base">ArtFrame Studio</strong>
-        <span class="mx-2">•</span>
-        <span>Custom Framing &amp; Gift Gallery</span>
-      </div>
-      <div>
-        © <span id="footerYear">2026</span> ArtFrame Studio. Order directly on WhatsApp.
-      </div>
+      <div><strong class="font-serif text-stone-900 text-base">ArtFrame Studio</strong><span class="mx-2">•</span><span>Custom Framing &amp; Gift Gallery</span></div>
+      <div>© <span id="footerYear">2026</span> ArtFrame Studio. Order directly on WhatsApp.</div>
     </div>
   </footer>
 
-  <!-- ==================== PIN MODAL (Owner Mode) ==================== -->
   <div id="pinModal" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-xs w-full p-6 shadow-2xl border border-stone-200 animate-fade-in">
       <div class="text-center mb-4">
@@ -349,96 +190,33 @@
         <p class="text-xs text-stone-500 mt-1">Enter 4-digit PIN (default: <strong>1234</strong>)</p>
       </div>
       <form id="pinForm" class="space-y-3">
-        <input
-          id="pinInput"
-          type="password"
-          inputmode="numeric"
-          maxlength="6"
-          placeholder="••••"
-          class="w-full text-center tracking-[0.5em] text-2xl font-bold py-3 rounded-xl border border-stone-300 focus:border-stone-900 outline-none"
-        />
+        <input id="pinInput" type="password" inputmode="numeric" maxlength="6" placeholder="••••" class="w-full text-center tracking-[0.5em] text-2xl font-bold py-3 rounded-xl border border-stone-300 focus:border-stone-900 outline-none" />
         <p id="pinError" class="hidden text-xs text-rose-600 text-center font-medium">Wrong PIN. Please try again.</p>
         <div class="grid grid-cols-2 gap-2 pt-1">
-          <button
-            id="cancelPinBtn"
-            type="button"
-            class="py-2.5 rounded-xl border border-stone-200 text-stone-600 text-sm font-semibold hover:bg-stone-50"
-          >
-            Cancel
-          </button>
-          <button
-            type="submit"
-            class="py-2.5 rounded-xl bg-stone-900 text-white text-sm font-semibold hover:bg-stone-800"
-          >
-            Unlock
-          </button>
+          <button id="cancelPinBtn" type="button" class="py-2.5 rounded-xl border border-stone-200 text-stone-600 text-sm font-semibold hover:bg-stone-50 cursor-pointer">Cancel</button>
+          <button type="submit" class="py-2.5 rounded-xl bg-stone-900 text-white text-sm font-semibold hover:bg-stone-800 cursor-pointer">Unlock</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- ==================== CART DRAWER ==================== -->
   <div id="cartOverlay" class="hidden fixed inset-0 z-50 bg-stone-950/50 backdrop-blur-xs"></div>
-  <aside
-    id="cartDrawer"
-    class="drawer-panel fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white shadow-2xl translate-x-full flex flex-col"
-  >
+  <aside id="cartDrawer" class="drawer-panel fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white shadow-2xl translate-x-full flex flex-col">
     <div class="px-5 py-4 border-b border-stone-200 flex items-center justify-between bg-stone-50">
-      <div>
-        <h2 class="font-serif text-lg font-bold text-stone-900">Your Frame Cart</h2>
-        <p id="cartSubText" class="text-xs text-stone-500">0 items</p>
-      </div>
-      <button
-        id="closeCartBtn"
-        type="button"
-        class="w-9 h-9 rounded-xl bg-white border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold"
-      >
-        ✕
-      </button>
+      <div><h2 class="font-serif text-lg font-bold text-stone-900">Your Frame Cart</h2><p id="cartSubText" class="text-xs text-stone-500">0 items</p></div>
+      <button id="closeCartBtn" type="button" class="w-9 h-9 rounded-xl bg-white border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold cursor-pointer">✕</button>
     </div>
-
     <div class="flex-1 overflow-y-auto p-5 space-y-4">
-      <div id="cartEmpty" class="text-center py-12">
-        <div class="text-4xl mb-2">🛍️</div>
-        <p class="text-sm font-semibold text-stone-700">Your cart is empty</p>
-        <p class="text-xs text-stone-500 mt-1">Select a frame &amp; size to add it here.</p>
-      </div>
+      <div id="cartEmpty" class="text-center py-12"><div class="text-4xl mb-2">🛍️</div><p class="text-sm font-semibold text-stone-700">Your cart is empty</p><p class="text-xs text-stone-500 mt-1">Select a frame &amp; size to add it here.</p></div>
       <div id="cartItemsContainer" class="space-y-3"></div>
     </div>
-
     <div id="cartFooter" class="hidden p-5 border-t border-stone-200 bg-stone-50 space-y-3">
-      <div class="flex items-center justify-between text-base font-bold text-stone-900">
-        <span>Total Estimate</span>
-        <span id="cartTotalAmount">₹0</span>
-      </div>
-      <button
-        id="checkoutWhatsappBtn"
-        type="button"
-        class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm flex items-center justify-center gap-2 transition-all"
-      >
-        <span>💬</span>
-        <span>Order All on WhatsApp</span>
-      </button>
-      <button
-        id="clearCartBtn"
-        type="button"
-        class="w-full py-1.5 text-xs font-semibold text-stone-500 hover:text-rose-600"
-      >
-        Clear Cart
-      </button>
+      <div class="flex items-center justify-between text-base font-bold text-stone-900"><span>Total Estimate</span><span id="cartTotalAmount">₹0</span></div>
+      <button id="checkoutWhatsappBtn" type="button" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm flex items-center justify-center gap-2 transition-all cursor-pointer"><span>💬</span><span>Order All on WhatsApp</span></button>
+      <button id="clearCartBtn" type="button" class="w-full py-1.5 text-xs font-semibold text-stone-500 hover:text-rose-600 cursor-pointer">Clear Cart</button>
     </div>
   </aside>
 
-  <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-200">
-    <div id="toastMsg" class="px-4 py-2.5 rounded-full bg-stone-900 text-white text-xs sm:text-sm font-semibold shadow-xl">
-      Updated
-    </div>
+    <div id="toastMsg" class="px-4 py-2.5 rounded-full bg-stone-900 text-white text-xs sm:text-sm font-semibold shadow-xl">Updated</div>
   </div>
-
-  <!-- ==================== APP SCRIPT (ES MODULE FOR FIREBASE) ==================== -->
-  <script type="module">
-    /**
-     * =========================================================================
-     * 🔥 FIREBASE CONFIGURATION (OPTIONAL — FOR LIVE MULTI-DEVICE SYNC)
-     * ------------------------------------------------------------------------
